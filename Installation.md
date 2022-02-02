@@ -9,11 +9,11 @@ ropm install log@npm:roku-log
 
 ## Import the logMixin script
 
-## brightscript
+**brightscript**
 
 The `logMixin.brs` script must be imported into all views that use the logging api:
 
-## brighterscript
+**brighterscript**
 
 In your .bs file:
 
