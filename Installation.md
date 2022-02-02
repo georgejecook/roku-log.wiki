@@ -21,7 +21,7 @@ In your .bs file:
 import "pkg:/source/roku_modules/log/LogMixin.brs"
 ```
 
-## initialize the logging framework
+## Initialize the logging framework
 
 You initialize the log manager, by calling `log.initializeLogManager`, with 2 arguments:
 
