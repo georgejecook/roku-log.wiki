@@ -13,4 +13,4 @@ roku-log is a logging framework for Roku Scenegraph apps. It is specifically tai
    - Screen - screen overlay
    - NodeTransport - log lines go to a node, which you can view in RALE (Roku Advanced Layout Editor), where you can read/copy the values into json
    - HTTPTransport - send logged lines to a webservice
- - Easy to [add custom transports](https://github.com/georgejecook/roku-log/wiki/6.-Transports)
+ - Easy to [add custom transports](https://github.com/georgejecook/roku-log/wiki/6.-Transports#custom-transports)
