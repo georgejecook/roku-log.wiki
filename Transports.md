@@ -6,17 +6,17 @@ roku-log ships with the following:
  - log_NodeTransport - prints to a node, you can check in RALE
  - log_HTTPTransport - posts logs as json lines, to a http url
 
-# Configuring transports
+## Configuring transports
 
 After you have called initializeLogManager, you can access the transports from `m.top._rLog.transports[index]`, where index is the index of your transports you passed in _minus_ the printTransport, which, for efficiency reason's is a special, built in transport.
 
-## ScreenTransport:
+### ScreenTransport:
 
 You can set the following properties:
 
  - maxVisibleLines
 
-## HTTPTransport
+### HTTPTransport
 
 The http transport POSTS a json blob, containing the logged lines as an array, as follows:
 ```
@@ -29,7 +29,7 @@ You can set the following properties:
 - maxSecondsBeforeSending
 - url
 
-### Simple express logger:
+#### Simple express logger:
 
 You can make a simple app for printing out logged output from the HTTP logger with the following code:
 
